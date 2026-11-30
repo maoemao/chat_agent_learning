@@ -1,0 +1,13 @@
+{
+  "name": "iphone-agent-lab",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env.local server.ts",
+    "test": "node --test tests/*.test.ts",
+    "eval": "node eval/run.ts",
+    "eval:live": "node --env-file-if-exists=.env.local eval/run.ts --live",
+    "eval:broken": "node eval/run.ts --ignore-memory"
+  }
+}

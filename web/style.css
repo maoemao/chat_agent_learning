@@ -1,0 +1,44 @@
+:root { color-scheme: light; --ink: #1c302d; --muted: #47605a; --line: #cfdad2; --paper: #fbfcf8; --green: #115949; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f0f3ed; color: var(--ink); font: 16px/1.6 "Atkinson Hyperlegible Next", "PingFang SC", system-ui, sans-serif; }
+.wrap { width: min(1130px, 92%); margin: 0 auto; }
+header { border-bottom: 1px solid var(--line); background: var(--paper); }
+.bar, .heading, .input-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.bar { min-height: 58px; }.bar strong { font-size: 17px; }
+#mode, #steps { font-size: 13px; color: var(--muted); }
+main { padding: 40px 0 56px; }
+h1 { margin: 0; font-size: clamp(28px, 4vw, 44px); line-height: 1.25; letter-spacing: -.04em; }
+.intro { color: var(--muted); margin: 12px 0 28px; max-width: 760px; }
+.workspace { display: grid; grid-template-columns: 1fr 1.05fr; gap: 18px; align-items: start; }
+.panel { min-width: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--paper); overflow: hidden; }
+.heading { padding: 16px 20px; border-bottom: 1px solid var(--line); }
+h2 { font-size: 18px; margin: 0; } h3, label { font-size: 14px; font-weight: 650; }
+.chat { min-height: 180px; max-height: 45vh; overflow: auto; padding: 16px 20px; }
+.empty { color: var(--muted); font-size: 14px; }
+.bubble { margin: 0 0 14px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bubble strong { display: block; font-size: 12px; color: var(--muted); }
+.bubble span { display: inline-block; padding: 6px 11px; border-radius: 9px; background: #eaf0e8; }
+.user { text-align: right; }.user span { background: #d5ece1; }
+form { padding: 16px 20px; border-top: 1px solid var(--line); }
+.input-row { margin: 6px 0 10px; } input, button { font: inherit; }
+input { min-width: 0; flex: 1; padding: 9px 12px; border: 1px solid #9aada2; border-radius: 7px; background: white; color: var(--ink); }
+button, summary { cursor: pointer; } button { border: 1px solid var(--line); border-radius: 7px; }
+#send { background: var(--green); color: white; padding: 9px 18px; }
+button:disabled { opacity: .6; cursor: wait; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; }
+.examples button { color: var(--green); background: var(--paper); padding: 4px 8px; font-size: 12px; }
+button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #c4872f; outline-offset: 2px; }
+.memory { background: #e9efe5; padding: 13px 20px; }.memory h3, .memory p { margin: 0; }.memory p { font-size: 14px; color: var(--muted); }
+#turn-picker { padding: 12px 20px 0; }
+#trace-turn { display: block; width: 100%; margin-top: 4px; padding: 6px; font: inherit; font-size: 14px; }
+.phone-examples { margin: 14px 0 0; padding: 8px 0 0; border: 0; border-top: 1px solid var(--line); }
+.phone-examples legend { padding: 0 6px 0 0; font-size: 13px; color: var(--muted); }
+.phone-card { margin: 0 0 16px; padding: 14px 16px; border: 1px solid #9ab8a7; border-radius: 10px; background: #eef5ee; }
+.phone-card h3 { margin: 0; font-size: 16px; }
+.phone-card dl { display: grid; grid-template-columns: max-content 1fr; gap: 3px 15px; margin: 8px 0; font-size: 14px; }
+.phone-card dt { color: var(--muted); }.phone-card dd { margin: 0; font-weight: 600; }
+.phone-card summary { color: var(--green); }
+.trace { padding: 6px 20px 16px; }.trace details { border-bottom: 1px solid var(--line); padding: 9px 0; }.trace details:last-child { border-bottom: 0; }
+summary { font-size: 14px; overflow-wrap: anywhere; }.node { margin-right: 10px; font: 12px/1.5 "IBM Plex Mono", ui-monospace, monospace; color: var(--green); }
+pre { padding: 12px; background: #172d29; color: #e4f3e3; font: 12px/1.6 "IBM Plex Mono", ui-monospace, monospace; white-space: pre-wrap; overflow-wrap: anywhere; border-radius: 7px; }
+@media (max-width: 760px) { .workspace { grid-template-columns: 1fr; } main { padding-top: 25px; } .chat { min-height: 115px; } }
