@@ -1,5 +1,9 @@
 # 苹果手机购物实验室
 
+<p align="center">
+  <img src="./docs/images/agent-lab-demo.png" width="92%" alt="Chat Agent Learning 工具调用与 6 步执行记录" />
+</p>
+
 面向前端开发的 TypeScript 后端练习。用支付宝和银行卡练习余额查询、记忆与工具调用，再对照购买同一部苹果手机时后端怎样按预算、余额生成购物预览卡。
 
 ## 第一次运行
